@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "neon-english",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "neon-english-catalog",
+    "database_id": "d60d6a5c-b3a6-4dc8-bb21-e8208961049f",
+    "migrations_dir": "migrations"
+  }],
+  "r2_buckets": [{
+    "binding": "CONTENT",
+    "bucket_name": "neon-english-content"
+  }]
+}

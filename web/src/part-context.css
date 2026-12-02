@@ -1,0 +1,7 @@
+.part-question:not(.has-media) { display: block; }
+.part-context { line-height: 1.55; overflow-wrap: anywhere; }
+.part-context p { margin: 0 0 12px; }
+.part-context img { display: block; width: auto; height: auto; max-width: 100%; margin: 10px 0; }
+.part-context table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.part-context td, .part-context th { border: 1px solid #dce6df; padding: 7px; }
+.part-context [style] { max-width: 100% !important; }

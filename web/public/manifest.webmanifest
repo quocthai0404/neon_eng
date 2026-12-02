@@ -1,0 +1,17 @@
+{
+  "name": "Neon English",
+  "short_name": "Neon",
+  "description": "Không gian tự học TOEIC của bạn",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f9f8",
+  "theme_color": "#f7f9f8",
+  "icons": [{
+    "src": "/icons/neon-icon.png",
+    "sizes": "1024x1024",
+    "type": "image/png",
+    "purpose": "any maskable"
+  }]
+}

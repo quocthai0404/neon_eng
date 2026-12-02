@@ -1,0 +1,40 @@
+{
+  "name": "neon-english",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:worker": "npm run build && wrangler dev --local",
+    "build": "tsc -p tsconfig.web.json --noEmit && vite build",
+    "check:web": "tsc -p tsconfig.web.json --noEmit",
+    "check:worker": "tsc -p tsconfig.worker.json --noEmit",
+    "test": "vitest run --config vitest.config.ts",
+    "test:api:local": "node scripts/smoke-local.mjs",
+    "deploy": "npm run build && npm run check:worker && wrangler deploy",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply neon-english-catalog --local",
+    "db:migrate:remote": "wrangler d1 migrations apply neon-english-catalog --remote"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.0",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/dompurify": "^3.0.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "drizzle-kit": "^0.31.11",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
+  }
+}
